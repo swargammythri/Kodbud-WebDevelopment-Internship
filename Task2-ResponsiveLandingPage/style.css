@@ -1,0 +1,34 @@
+/* Mobile Menu Button */
+.menu-toggle{
+  display:none;
+  font-size:28px;
+  color:#fff;
+  cursor:pointer;
+}
+
+/* Mobile Responsive Navbar */
+@media(max-width:768px){
+
+  .menu-toggle{
+    display:block;
+  }
+
+  .nav-links{
+    display:none;
+    flex-direction:column;
+    background:#111;
+    position:absolute;
+    top:70px;
+    right:20px;
+    padding:20px;
+    border-radius:10px;
+  }
+
+  .nav-links.active{
+    display:flex;
+  }
+
+  .nav-btn{
+    display:none;
+  }
+}
